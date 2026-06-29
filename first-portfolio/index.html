@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>html{background:#1a1614}</style>
+  <script>!function(){var t=sessionStorage.getItem('txText'),c=sessionStorage.getItem('txColor');if(t){document.documentElement.classList.add('skip-preloader');var d=document.createElement('div');d.id='txInitCover';d.style.cssText='position:fixed;inset:0;z-index:9890;background:'+(c||'#1a1614')+';pointer-events:none;';document.documentElement.appendChild(d);}}();</script>
+  <title>Portfolio — Your Name / Portfolio</title>
+  <meta name="description" content="Your Name — Brand identity, visual design and digital art. Explore projects, artworks and more." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;700;900&family=Space+Grotesk:wght@400;500;600;700;800&family=VT323&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/nav.css" />
+</head>
+<body class="page-index js-ready cursor-right">
+
+  <!-- SVG Filters for Liquid Mask -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="width: 0; height: 0; position: absolute; pointer-events: none; z-index: -1;">
+    <defs>
+      <filter id="gooey">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="32" result="blur"/>
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 25 -7" result="gooey"/>
+        <feBlend in="SourceGraphic" in2="gooey"/>
+      </filter>
+      <mask id="liquidMask">
+        <g filter="url(#gooey)">
+          <circle id="blob1" cx="629" cy="316" r="180" fill="white"/>
+          <circle id="blob2" cx="583" cy="237" r="130" fill="white"/>
+          <circle id="blob3" cx="759" cy="267" r="100" fill="white"/>
+          <circle id="blob4" cx="735" cy="178" r="80" fill="white"/>
+          <circle id="blob5" cx="563" cy="195" r="65" fill="white"/>
+          <circle id="blob6" cx="644" cy="201" r="52" fill="white"/>
+        </g>
+      </mask>
+    </defs>
+  </svg>
+
+  <a href="#mainContent" class="skip-to-content">Skip to content</a>
+
+  <!-- ========== PRELOADER (TV LOADER) ========== -->
+  <div class="preloader" id="preloader" aria-hidden="true" role="presentation">
+    <div class="tv-outer">
+      <div class="tv-screen">
+        <div class="tv-inner" id="tvInner">
+          <!-- SMPTE Color Bars -->
+          <div class="tv-bars" aria-hidden="true">
+            <div class="tv-bar tv-bar--w"></div>
+            <div class="tv-bar tv-bar--y"></div>
+            <div class="tv-bar tv-bar--c"></div>
+            <div class="tv-bar tv-bar--g"></div>
+            <div class="tv-bar tv-bar--m"></div>
+            <div class="tv-bar tv-bar--r"></div>
+            <div class="tv-bar tv-bar--b"></div>
+          </div>
+          <div class="tv-bars-bottom" aria-hidden="true">
+            <div class="tv-bar-b tv-bar-b--1"></div>
+            <div class="tv-bar-b tv-bar-b--2"></div>
+            <div class="tv-bar-b tv-bar-b--3"></div>
+            <div class="tv-bar-b tv-bar-b--4"></div>
+            <div class="tv-bar-b tv-bar-b--5"></div>
+            <div class="tv-bar-b tv-bar-b--6"></div>
+            <div class="tv-bar-b tv-bar-b--7"></div>
+          </div>
+          <div class="tv-barcode tv-barcode--left" aria-hidden="true"></div>
+          <div class="tv-barcode tv-barcode--right" aria-hidden="true"></div>
+          <div class="tv-chaos" aria-hidden="true">
+            <div class="tv-cb tv-cb-1"></div><div class="tv-cb tv-cb-2"></div>
+            <div class="tv-cb tv-cb-3"></div><div class="tv-cb tv-cb-4"></div>
+            <div class="tv-cb tv-cb-5"></div><div class="tv-cb tv-cb-6"></div>
+            <div class="tv-cb tv-cb-7"></div><div class="tv-cb tv-cb-8"></div>
+            <div class="tv-cb tv-cb-9"></div><div class="tv-cb tv-cb-10"></div>
+            <div class="tv-cb tv-cb-11"></div><div class="tv-cb tv-cb-12"></div>
+            <div class="tv-cb tv-cb-13"></div><div class="tv-cb tv-cb-14"></div>
+            <div class="tv-cb tv-cb-15"></div><div class="tv-cb tv-cb-16"></div>
+            <div class="tv-cb tv-cb-17"></div><div class="tv-cb tv-cb-18"></div>
+            <div class="tv-cb tv-cb-19"></div><div class="tv-cb tv-cb-20"></div>
+            <div class="tv-cb tv-cb-21"></div><div class="tv-cb tv-cb-22"></div>
+            <div class="tv-cb tv-cb-23"></div><div class="tv-cb tv-cb-24"></div>
+            <div class="tv-cb tv-cb-25"></div><div class="tv-cb tv-cb-26"></div>
+            <div class="tv-cb tv-cb-27"></div><div class="tv-cb tv-cb-28"></div>
+            <div class="tv-cb tv-cb-29"></div><div class="tv-cb tv-cb-30"></div>
+            <div class="tv-cross tv-cross-1"></div>
+            <div class="tv-cross tv-cross-2"></div>
+            <div class="tv-cross tv-cross-3"></div>
+          </div>
+          <div class="tv-center">
+            <div class="tv-panel">
+              <div class="tv-msg">STREAM<br/>STARTING<br/>SOON</div>
+              <div class="tv-panel-bar">
+                <div class="tv-progress">
+                  <div class="tv-progress-fill" id="tvProgressFill"></div>
+                </div>
+                <span class="tv-pct" id="tvPct">0%</span>
+              </div>
+              <div class="tv-skip-hint" id="tvSkipHint" aria-hidden="true">
+                <span class="tv-skip-desktop">PRESS SPACE OR ESC TO SKIP</span>
+                <span class="tv-skip-mobile">TAP TO SKIP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tv-bios" id="tvBios"></div>
+        <div class="tv-scanlines" aria-hidden="true"></div>
+        <canvas class="tv-grain-canvas" id="tvGrainCanvas" width="1600" height="900"></canvas>
+        <canvas class="tv-glitch-canvas" id="tvGlitchCanvas" width="320" height="200"></canvas>
+        <div class="tv-scanner-lines" aria-hidden="true">
+          <span style="--dur:9s;--del:0s"></span>
+          <span style="--dur:13s;--del:-5s"></span>
+          <span style="--dur:17s;--del:-10s"></span>
+        </div>
+        <div class="tv-inner-glow" aria-hidden="true"></div>
+        <div class="tv-vignette" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="site-nav" aria-label="Site navigation">
+    <div class="nav-left">
+      <span class="nav-left-text" id="navIndexLabel">YOUR NAME</span>
+    </div>
+    <div class="nav-links">
+      <a href="#projects" class="nav-link" data-nav-link="projects">Projects</a>
+      <a href="#artworks" class="nav-link" data-nav-link="artworks">Artworks</a>
+      <a href="#contact" class="nav-link" data-nav-link="contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main id="mainContent">
+    <h1 class="sr-only">Your Name — Designer & Portfolio</h1>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero-section" id="hero">
+      <div class="bg-layer" aria-hidden="true">
+        <canvas class="bg-canvas" id="bgCanvas"></canvas>
+        <canvas class="fluid-canvas" id="fluidCanvas"></canvas>
+        <div class="bg-noise"></div>
+      </div>
+
+      <div class="slide-group" id="slideGroup">
+        <div class="portrait-section" id="portraitSection">
+          <div class="portrait-frame" id="portraitFrame">
+          <img class="portrait-base" id="portraitBase" src="assets/images/new_pot.png" alt="Portrait photo" draggable="false" fetchpriority="high" />
+<img class="portrait-illustration" id="portraitIllustration" src="assets/images/sketch.png" alt="Sketch illustration" draggable="false" />
+            <canvas class="illustration-canvas" id="illustrationCanvas"></canvas>
+          </div>
+        </div>
+
+        <div class="name-section" id="nameSection" aria-label="Your Name">
+          <div class="name-display" id="nameDisplay"></div>
+        </div>
+      </div>
+
+      <!-- LEFT/RIGHT SIDE LABELS -->
+      <nav aria-label="Section navigation" class="hero-sides">
+        <a href="#projects" class="side side--left" id="sideLeft" aria-label="Projects">
+          <span class="side-text"><span class="side-arrow">←</span> PROJECTS</span>
+          <span class="side-nr">01</span>
+        </a>
+        <a href="#artworks" class="side side--right" id="sideRight" aria-label="Artworks">
+          <span class="side-nr">02</span>
+          <span class="side-text">ARTWORKS <span class="side-arrow">→</span></span>
+        </a>
+      </nav>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="page-section page-projects">
+      <div class="section-content">
+        <h2 class="section-title">PROJECTS</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <div class="project-image-placeholder" style="background: linear-gradient(135deg, #e8e0d4 0%, #d4c8b8 50%, #c4b8a8 100%);">
+                <span class="project-placeholder-text">Project 1</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">Brand Identity</h3>
+              <p class="project-category">Visual Design</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <div class="project-image-placeholder" style="background: linear-gradient(135deg, #d4c8b8 0%, #c4b8a8 50%, #b8a898 100%);">
+                <span class="project-placeholder-text">Project 2</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">Web Design</h3>
+              <p class="project-category">UX/UI</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <div class="project-image-placeholder" style="background: linear-gradient(135deg, #c4b8a8 0%, #b8a898 50%, #a89888 100%);">
+                <span class="project-placeholder-text">Project 3</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">Mobile App</h3>
+              <p class="project-category">Interface Design</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <div class="project-image-placeholder" style="background: linear-gradient(135deg, #b8a898 0%, #a89888 50%, #988878 100%);">
+                <span class="project-placeholder-text">Project 4</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">Illustration</h3>
+              <p class="project-category">Digital Art</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTWORKS SECTION -->
+    <section id="artworks" class="page-section page-artworks">
+      <div class="section-content">
+        <h2 class="section-title">ARTWORKS</h2>
+        <div class="artworks-grid">
+          <div class="artwork-item large">
+            <div class="artwork-placeholder" style="background: linear-gradient(45deg, #e8e0d4, #d4c8b8);">
+              <span>Artwork 1</span>
+            </div>
+          </div>
+          <div class="artwork-item">
+            <div class="artwork-placeholder" style="background: linear-gradient(135deg, #d4c8b8, #c4b8a8);">
+              <span>Artwork 2</span>
+            </div>
+          </div>
+          <div class="artwork-item">
+            <div class="artwork-placeholder" style="background: linear-gradient(225deg, #c4b8a8, #b8a898);">
+              <span>Artwork 3</span>
+            </div>
+          </div>
+          <div class="artwork-item">
+            <div class="artwork-placeholder" style="background: linear-gradient(315deg, #b8a898, #a89888);">
+              <span>Artwork 4</span>
+            </div>
+          </div>
+          <div class="artwork-item large">
+            <div class="artwork-placeholder" style="background: linear-gradient(60deg, #e8e0d4, #c4b8a8);">
+              <span>Artwork 5</span>
+            </div>
+          </div>
+          <div class="artwork-item">
+            <div class="artwork-placeholder" style="background: linear-gradient(120deg, #d4c8b8, #a89888);">
+              <span>Artwork 6</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="page-section page-contact">
+      <div class="section-content">
+        <h2 class="section-title">CONTACT</h2>
+        <div class="contact-layout">
+          <div class="contact-info">
+            <p class="contact-intro">Let's create something amazing together.</p>
+            <div class="contact-links">
+              <a href="mailto:hello@yourname.com" class="contact-link">hello@yourname.com</a>
+              <a href="#" class="contact-link" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="#" class="contact-link" target="_blank" rel="noopener">Instagram</a>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="name" name="name" placeholder="Your Name" required />
+              <label for="name">Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder="Your Email" required />
+              <label for="email">Email</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+              <label for="message">Message</label>
+            </div>
+            <button type="submit" class="submit-btn">
+              <span>SEND MESSAGE</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+  </div>
+
+  <!-- Page transition overlay -->
+  <div id="pageOverlay"><span class="overlay-label" id="overlayLabel"></span></div>
+
+  <!-- Page TV Overlay -->
+  <div class="page-tv-overlay" aria-hidden="true">
+    <div class="page-scanlines"></div>
+    <canvas class="page-grain-canvas" id="pageGrainCanvas" width="800" height="600"></canvas>
+    <div class="page-scanner-lines">
+      <span style="--dur: 10s; --op: 0.10; --del: 0.000s;"></span>
+      <span style="--dur: 13s; --op: 0.07; --del: 0.070s;"></span>
+      <span style="--dur: 17s; --op: 0.04; --del: 0.140s;"></span>
+    </div>
+    <div class="page-inner-glow"></div>
+    <div class="page-vignette"></div>
+  </div>
+
+  <!-- CRT Glass Bevel -->
+  <div class="page-crt-bevel" aria-hidden="true"></div>
+  <!-- CRT Corner Frame -->
+  <div class="page-tv-frame" aria-hidden="true"></div>
+  <!-- CRT Inner Stroke -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="page-tv-stroke" aria-hidden="true" viewBox="0 0 1536 776">
+    <path d="" fill="none" stroke="rgba(30,28,26,0.10)" stroke-width="6"/>
+  </svg>
+
+  <script>
+    (function(){
+      var w = window.innerWidth;
+      if (w < 1200) {
+        window.FluidSimOverride = {
+          CURL: w < 600 ? 8 : w < 900 ? 12 : 16,
+          SPLAT_RADIUS: w < 600 ? 0.18 : w < 900 ? 0.20 : 0.22,
+          SIM_RESOLUTION: w < 600 ? 64 : w < 900 ? 96 : 128,
+          PRESSURE_ITERATIONS: w < 600 ? 8 : w < 900 ? 12 : 16,
+        };
+      }
+    })();
+  </script>
+  <script src="assets/js/transition.js" defer></script>
+  <script src="assets/js/fluid.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/nav.js" defer></script>
+  <script src="assets/js/tv-overlay.js" defer></script>
+</body>
+</html>
